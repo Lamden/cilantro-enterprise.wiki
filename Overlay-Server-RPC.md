@@ -1,5 +1,7 @@
 Commands:
 
+Bytes are serialized with base 16 hex strings.
+
 * `join`
   * `{"join": [32 byte verifying key, 4 byte IP address]}`
   * Nodes receiving this RPC request will ping the IP address provided for proof that they are the owner of the verifying key provided.
