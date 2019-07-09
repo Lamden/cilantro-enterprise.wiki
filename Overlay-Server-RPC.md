@@ -3,11 +3,11 @@ Commands:
 Bytes are serialized with base 16 hex strings.
 
 * `join`
-  * `{"join": [32 byte verifying key, 4 byte IP address]}`
+  * `{"join": [32 byte verifying key, 4 byte IP address, unsigned short int of port]}`
   * Nodes receiving this RPC request will ping the IP address provided for proof that they are the owner of the verifying key provided.
   * A successful join is published to the entire quorum so that there is data redundancy.
 * `leave`
-  * `{"leave": [32 bytes verifying key, 4 byte IP address]}`
+  * `{"leave": [32 bytes verifying key, 4 byte IP address, unsigned short int of port]]}`
   * Nodes receiving this RPC request will check to see if they have matching verifying key and IP address mappings in their address book. If so, they will ping the provided node and expect a confirmation that they are leaving the quorum.
   * A successful leave is published to the entire quorum so that there is data redundancy.
 * `ping`
