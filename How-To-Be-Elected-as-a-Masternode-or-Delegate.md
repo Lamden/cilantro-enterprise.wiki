@@ -39,3 +39,10 @@ To do this, follow step 1 again, but put a smaller number of tau:
 |---------------|---------------|---------|--------------------|---------|
 | currency      | approve       | 10      | elect_delegates    | 100_000 |
 | currency      | approve       | 10      | elect_masternodes  | 100_000 |
+
+After that, simply vote for the person you want by sending a corresponding transaction:
+
+| Contract Name     | Function Name  | address                   | Stamps  |
+|-------------------|----------------|---------------------------|---------|
+| elect_delegates   | vote_candidate | <VK in Hex String format> | 100_000 |
+| elect_masternodes | vote_candidate | <VK in Hex String format> | 100_000 |
