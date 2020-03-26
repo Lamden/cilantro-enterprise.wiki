@@ -11,9 +11,9 @@ To do this, send only *one* transaction to the network that has the appropriate 
 |---------------|---------------|---------|--------------------|---------|
 | currency      | approve       | 50_000  | elect_delegates    | 100_000 |
 | currency      | approve       | 100_000 | elect_masternodes  | 100_000 |
-|               |               |         |                    |         |
 
 2. Register yourself with that election contract.
+
 **This will withdraw your stake. Make sure that you are certain before continuing.**
 
 To do this, simply call the `register` function on the appropriate election contract.
@@ -24,4 +24,3 @@ To do this, simply call the `register` function on the appropriate election cont
 |-------------------|---------------|---------|
 | elect_delegates   | register      | 100_000 |
 | elect_masternodes | register      | 100_000 |
-|                   |               |         |
