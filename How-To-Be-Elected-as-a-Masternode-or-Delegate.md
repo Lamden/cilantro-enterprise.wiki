@@ -44,5 +44,5 @@ After that, simply vote for the person you want by sending a corresponding trans
 
 | Contract Name     | Function Name  | address                   | Stamps  |
 |-------------------|----------------|---------------------------|---------|
-| elect_delegates   | vote_candidate | <VK in Hex String format> | 100_000 |
-| elect_masternodes | vote_candidate | <VK in Hex String format> | 100_000 |
+| elect_delegates   | vote_candidate | `VK in Hex String format` | 100_000 |
+| elect_masternodes | vote_candidate | `VK in Hex String format` | 100_000 |
