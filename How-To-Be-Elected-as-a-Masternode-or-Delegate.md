@@ -9,7 +9,7 @@ To do this, send only *one* transaction to the network that has the appropriate 
 
 | Contract Name | Function Name | Amount  | To                 | Stamps  |
 |---------------|---------------|---------|--------------------|---------|
-| currency      | approve       | 50_000  | elect_delegates    | 100_000 |
+| currency      | approve       | 100_000 | elect_delegates    | 100_000 |
 | currency      | approve       | 100_000 | elect_masternodes  | 100_000 |
 
 ***
